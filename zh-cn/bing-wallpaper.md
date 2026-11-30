@@ -1,4 +1,6 @@
 ## Bing Wallpaper
+2026-12-01 | [帝企鹅，毛德皇后地，南极洲 (© Stefan Christmann/Nature Picture Library)](https://cn.bing.com/th?id=OHR.EmperorAntarctica_ZH-CN2597241765_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
+
 2026-11-30 | [奎雷英，特罗特尼什半岛，斯凯岛，苏格兰 (© Matt Anderson Photography/Getty Images)](https://cn.bing.com/th?id=OHR.QuiraingSkye_ZH-CN0793055710_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
 
 2026-11-28 | [捷克布拉格老城区与伏尔塔瓦河 (© Lara_Uhryn/Getty Images)](https://cn.bing.com/th?id=OHR.VltavaPrague_ZH-CN9898139716_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) 
